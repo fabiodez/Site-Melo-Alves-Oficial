@@ -12,16 +12,19 @@ const Contact: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div>
-            {/* Adicionado width="100%" para garantir que a sombra lateral não seja cortada */}
+            {/* Adicionado width="100%" para garantir largura total */}
             <Reveal width="100%">
-              {/* Wrapper com padding vertical amplo (py-12) para criar uma "zona de segurança" para o glow e a fonte */}
-              <div className="py-12 -my-6">
+              {/* 
+                  Ajuste de Padding: 
+                  Removido o margin negativo que colapsava o container.
+                  Mantido o padding (py-6) para garantir espaço para o brilho (glow) e sombras do texto sem cortes.
+              */}
+              <div className="py-6">
                 <h2 className="text-4xl md:text-5xl font-display font-bold leading-tight">
-                  VAMOS CRIAR <br />
-                  <span className="gold-text inline-block pt-2">O FUTURO?</span>
+                  PRONTO PARA <span className="gold-text inline-block pt-2 pb-4">O FUTURO?</span>
                 </h2>
               </div>
-              <p className="text-gray-400 text-lg mb-8 mt-4">
+              <p className="text-gray-400 text-lg mb-8">
                 Sua marca merece estar à frente. Entre em contato para um orçamento personalizado ou para tirar dúvidas sobre nossos serviços.
               </p>
             </Reveal>

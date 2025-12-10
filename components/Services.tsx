@@ -20,8 +20,8 @@ const services = [
     icon: <Mail className="w-6 h-6" />,
     title: "Convites Digitais",
     description: "Convites interativos premium para casamentos e festas. Uma experiência única desde o primeiro contato do convidado.",
-    // Nova imagem: Convite de casamento elegante / Stationery
-    image: "https://images.unsplash.com/photo-1550026593-f38a6aaa4b7a?q=75&w=800&auto=format&fit=crop"
+    // Imagem atualizada: Convite de casamento elegante em fundo escuro com detalhes dourados (Envelope de lacre)
+    image: "https://images.unsplash.com/photo-1607153090263-c7823439b039?q=75&w=800&auto=format&fit=crop"
   },
   {
     icon: <TrendingUp className="w-6 h-6" />,
